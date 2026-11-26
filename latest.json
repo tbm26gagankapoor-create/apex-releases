@@ -1,0 +1,7 @@
+{
+  "versionCode": 1005,
+  "versionName": "0.2.5",
+  "apk": "apex-1005.apk",
+  "sha256": "0d84833a632117dc018a53c8763815d8ccdb12d19ef42406570e15d28f077a6f",
+  "notes": "CI: use the commit's first line as update notes"
+}
